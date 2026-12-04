@@ -17,9 +17,9 @@ dependencies = [
     "numpy",
     "pandas",
     "scipy",
-    "scikit-learn",
     "matplotlib",
     "astropy",
+    "threadpoolctl>=3.1",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -47,5 +47,3 @@ Issues = "https://github.com/xragua/bliss/issues"
 where = ["."]
 include = ["bliss*"]
 
-[tool.setuptools.package-data]
-"bliss.line_identification" = ["st_reduced.dat"]
